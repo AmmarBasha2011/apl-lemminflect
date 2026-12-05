@@ -1,0 +1,20 @@
+{
+  "name": "lemminflect",
+  "package": "lemminflect",
+  "version": "1.0.0",
+  "title": "مكتبة lemminflect — مكتبة lemminflect للغة APL للغة APL",
+  "description": "مكتبة lemminflect للغة APL. كلمات عربية للغة APL تلف حزمة lemminflect.",
+  "entry": "lemminflect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lemminflect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lemminflect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lemminflect"
+}
